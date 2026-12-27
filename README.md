@@ -30,7 +30,7 @@
   <img src="https://img.shields.io/badge/CSS-4B5364?style=for-the-badge&logo=css&logoColor=0d1117" alt="CSS" />
   <img src="https://img.shields.io/badge/JavaScript-4B5364?style=for-the-badge&logo=javascript&logoColor=0d1117" alt="JavaScript" />
   <img src="https://img.shields.io/badge/React-4B5364?style=for-the-badge&logo=react&logoColor=0d1117" alt="React" />
-  <img src="https://img.shields.io/badge/Git-4B5364?style=for-the-badge&logo=git&logoColor=0d1117" alt="Git" />
+  <img src="https://img.shields.io/badge/Git-3F4755?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
   <img src="https://img.shields.io/badge/GitHub-4B5364?style=for-the-badge&logo=github&logoColor=0d1117" alt="GitHub" />
 </p>
 
@@ -71,9 +71,9 @@
     <img src="https://img.shields.io/badge/LinkedIn-4B5364?style=for-the-badge" alt="LinkedIn" />
   </a>
   <a href="mailto:raquelvick44@gmail.com">
-    <img src="https://img.shields.io/badge/Email-4B5364?style=for-the-badge&logo=gmail&logoColor=0d1117" alt="Email" />
+   <img src="https://img.shields.io/badge/Email-3F4755?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
   <a href="https://wa.me/5581996064836">
-    <img src="https://img.shields.io/badge/WhatsApp-4B5364?style=for-the-badge&logo=whatsapp&logoColor=0d1117" alt="WhatsApp" />
+    <img src="https://img.shields.io/badge/WhatsApp-3F4755?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" />
   </a>
 </p>
