@@ -26,12 +26,9 @@
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0d1117&height=4" width="100%" alt="divider" />
 
 <p align="center">
-  <img src="https://img.shields.io/badge/HTML-4B5364?style=for-the-badge&logo=html5&logoColor=0d1117" alt="HTML" />
-  <img src="https://img.shields.io/badge/CSS-4B5364?style=for-the-badge&logo=css&logoColor=0d1117" alt="CSS" />
-  <img src="https://img.shields.io/badge/JavaScript-4B5364?style=for-the-badge&logo=javascript&logoColor=0d1117" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/React-4B5364?style=for-the-badge&logo=react&logoColor=0d1117" alt="React" />
-  <img src="assets/git.svg" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-4B5364?style=for-the-badge&logo=github&logoColor=0d1117" alt="GitHub" />
+  <a href="https://www.linkedin.com/in/rvictoriadev/"><img src="https://img.shields.io/badge/LinkedIn-4B5364?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="mailto:raquelvick44@gmail.com"><img src="assets/email.svg" alt="Email" /></a>
+  <a href="https://wa.me/5581996064836"><img src="assets/whatsapp.svg" alt="WhatsApp" /></a>
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=8f9295&height=4" width="100%" alt="divider" />
